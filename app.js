@@ -22,7 +22,7 @@ const DEF={
  course_title:{en:'Mechanical Engineering'},
  course_desc:{en:'The HND in Engineering (Mechanical) covers thermodynamics, fluid mechanics, machine design, manufacturing technology, engineering mathematics and workshop practice across four academic years.'},
  pick_year:{en:'Choose your academic year',si:'ඔබේ අධ්‍යයන වසර තෝරන්න'},latest:{en:'Latest notices',si:'නවතම දැන්වීම්'},
- y1:{en:'1st Year',si:'1 වසර'},y2:{en:'2nd Year',si:'2 වසර'},y3:{en:'3rd Year',si:'3 වසර'},y4:{en:'4th Year',si:'4 වසර'},
+ y1:{en:'1st Year',si:'1 වසර'},y2:{en:'2nd Year',si:'2 වසර'},y3:{en:'3rd Year',si:'3 වසර'},y4:{en:'Final Year',si:'අවසාන වසර'},
  about_title:{en:'About',si:'අප ගැන'},
  about_text:{en:'HNDE.lk is a student-run portal that shares lecture notes, past papers and announcements for the Higher National Diploma in Engineering (Mechanical).'},
  about_heading:{en:'Welcome to the Department of Mechanical Engineering'},
