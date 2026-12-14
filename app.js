@@ -26,7 +26,7 @@ const DEF={
  about_title:{en:'About',si:'අප ගැන'},
  about_text:{en:'HNDE.lk is a student-run portal that shares lecture notes, past papers and announcements for the Higher National Diploma in Engineering (Mechanical).'},
  about_heading:{en:'Welcome to the Department of Mechanical Engineering'},
- about_text2:{en:'We focus on theoretical knowledge and practical experience, helping students develop strong technical skills and professional confidence.'},
+
  about_image:{en:''},course_img1:{en:''},course_img2:{en:''},course_img3:{en:''},
  about_vision_title:{en:'Our Vision',si:'අපගේ දැක්ම'},about_vision:{en:'To become a leading center for technical education and excellence in Mechanical Engineering.'},
  about_mission_title:{en:'Our Mission',si:'අපගේ මෙහෙවර'},about_mission:{en:'To provide quality education and practical training for future engineering professionals.'},
